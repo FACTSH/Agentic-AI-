@@ -1,0 +1,55 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+secrets.py
+*secret*
+*credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Trained model artifacts
+models/
+*.h5
+*.pkl
+*.npy
+*.weights
+
+# Data (MIMIC-III is private medical data)
+MIMIC*/
+mimic*/
+dashboard/data/
+
+# Generated output images & plots
+*.png
+*.jpeg
+*.jpg
+*.pdf
+*.zip
+
+# Thesis / LaTeX
+btp/
+
+# Screenshots
+Screenshot*/
+
+# Misc
+Untitled
+untitled folder/
+.DS_Store
+*.log
